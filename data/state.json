@@ -755,23 +755,23 @@
      "dir": 1,
      "side": "CE",
      "strike": 25750,
-     "spot_in": 25729.2,
+     "spot_in": 25729.55,
      "expiry": "2026-12-22 15:30:00+05:30",
      "lots": 3,
-     "entry_prem": 143.68,
+     "entry_prem": 143.86,
      "entry_time": "10:50",
-     "stop_prem": 107.76,
-     "target_prem": 196.84160000000003,
+     "stop_prem": 107.89500000000001,
+     "target_prem": 197.08820000000003,
      "exit_prem": 155.83,
      "exit_time": "11:15",
      "reason": "time",
-     "points": 29.9,
-     "est_rupees": 2212.07
+     "points": 29.55,
+     "est_rupees": 2176.9
     }
    ],
    "notes": [],
-   "net_rupees": 2212.07,
-   "net_points": 29.9
+   "net_rupees": 2176.9,
+   "net_points": 29.55
   }
  ],
  "last_check": {
@@ -821,5 +821,5 @@
   "max_trades": 2,
   "max_consec_losses": 2
  },
- "updated": "2026-12-18T17:09:17.967865+05:30"
+ "updated": "2026-12-18T20:42:39.590511+05:30"
 }
