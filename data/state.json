@@ -755,23 +755,23 @@
      "dir": 1,
      "side": "CE",
      "strike": 25750,
-     "spot_in": 25729.55,
+     "spot_in": 25729.2,
      "expiry": "2026-12-22 15:30:00+05:30",
      "lots": 3,
-     "entry_prem": 143.86,
+     "entry_prem": 143.68,
      "entry_time": "10:50",
-     "stop_prem": 107.89500000000001,
-     "target_prem": 197.08820000000003,
+     "stop_prem": 107.76,
+     "target_prem": 196.84160000000003,
      "exit_prem": 155.83,
      "exit_time": "11:15",
      "reason": "time",
-     "points": 29.55,
-     "est_rupees": 2176.9
+     "points": 29.9,
+     "est_rupees": 2212.07
     }
    ],
    "notes": [],
-   "net_rupees": 2176.9,
-   "net_points": 29.55
+   "net_rupees": 2212.07,
+   "net_points": 29.9
   },
   {
    "date": "2026-12-21",
@@ -782,23 +782,23 @@
      "dir": -1,
      "side": "PE",
      "strike": 25550,
-     "spot_in": 25566.9,
+     "spot_in": 25566.8,
      "expiry": "2026-12-22 15:30:00+05:30",
      "lots": 6,
-     "entry_prem": 66.52,
+     "entry_prem": 66.57,
      "entry_time": "10:16",
-     "stop_prem": 49.89,
-     "target_prem": 91.1324,
-     "exit_prem": 49.89,
+     "stop_prem": 49.927499999999995,
+     "target_prem": 91.2009,
+     "exit_prem": 49.93,
      "exit_time": "10:51",
      "reason": "stop",
-     "points": -42.45,
-     "est_rupees": -6616.5
+     "points": -42.55,
+     "est_rupees": -6621.44
     }
    ],
    "notes": [],
-   "net_rupees": -6616.5,
-   "net_points": -42.45
+   "net_rupees": -6621.44,
+   "net_points": -42.55
   },
   {
    "date": "2026-12-22",
@@ -809,23 +809,23 @@
      "dir": -1,
      "side": "PE",
      "strike": 62400,
-     "spot_in": 62407.65,
+     "spot_in": 62407.7,
      "expiry": "2026-12-29 15:30:00+05:30",
      "lots": 2,
-     "entry_prem": 486.86,
+     "entry_prem": 486.83,
      "entry_time": "10:17",
-     "stop_prem": 365.145,
-     "target_prem": 666.9982000000001,
+     "stop_prem": 365.1225,
+     "target_prem": 666.9571000000001,
      "exit_prem": 494.4,
      "exit_time": "11:15",
      "reason": "time",
-     "points": 39.15,
-     "est_rupees": 294.55
+     "points": 39.2,
+     "est_rupees": 296.35
     }
    ],
    "notes": [],
-   "net_rupees": 294.55,
-   "net_points": 39.15
+   "net_rupees": 296.35,
+   "net_points": 39.2
   }
  ],
  "last_check": {
@@ -875,5 +875,5 @@
   "max_trades": 2,
   "max_consec_losses": 2
  },
- "updated": "2026-12-22T21:32:24.388914+05:30"
+ "updated": "2026-12-23T01:03:45.066673+05:30"
 }
