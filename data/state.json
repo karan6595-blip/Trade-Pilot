@@ -782,23 +782,23 @@
      "dir": -1,
      "side": "PE",
      "strike": 25550,
-     "spot_in": 25566.8,
+     "spot_in": 25566.9,
      "expiry": "2026-12-22 15:30:00+05:30",
      "lots": 6,
-     "entry_prem": 66.57,
+     "entry_prem": 66.52,
      "entry_time": "10:16",
-     "stop_prem": 49.927499999999995,
-     "target_prem": 91.2009,
-     "exit_prem": 49.93,
+     "stop_prem": 49.89,
+     "target_prem": 91.1324,
+     "exit_prem": 49.89,
      "exit_time": "10:51",
      "reason": "stop",
-     "points": -42.55,
-     "est_rupees": -6621.44
+     "points": -42.45,
+     "est_rupees": -6616.5
     }
    ],
    "notes": [],
-   "net_rupees": -6621.44,
-   "net_points": -42.55
+   "net_rupees": -6616.5,
+   "net_points": -42.45
   },
   {
    "date": "2026-12-22",
@@ -809,23 +809,23 @@
      "dir": -1,
      "side": "PE",
      "strike": 62400,
-     "spot_in": 62407.7,
+     "spot_in": 62407.65,
      "expiry": "2026-12-29 15:30:00+05:30",
      "lots": 2,
-     "entry_prem": 486.83,
+     "entry_prem": 486.86,
      "entry_time": "10:17",
-     "stop_prem": 365.1225,
-     "target_prem": 666.9571000000001,
+     "stop_prem": 365.145,
+     "target_prem": 666.9982000000001,
      "exit_prem": 494.4,
      "exit_time": "11:15",
      "reason": "time",
-     "points": 39.2,
-     "est_rupees": 296.35
+     "points": 39.15,
+     "est_rupees": 294.55
     }
    ],
    "notes": [],
-   "net_rupees": 296.35,
-   "net_points": 39.2
+   "net_rupees": 294.55,
+   "net_points": 39.15
   },
   {
    "date": "2026-12-23",
@@ -908,23 +908,23 @@
      "dir": 1,
      "side": "CE",
      "strike": 25350,
-     "spot_in": 25357.75,
+     "spot_in": 25357.55,
      "expiry": "2026-12-29 15:30:00+05:30",
      "lots": 5,
-     "entry_prem": 82.71,
+     "entry_prem": 82.61,
      "entry_time": "10:53",
-     "stop_prem": 62.0325,
-     "target_prem": 113.3127,
-     "exit_prem": 75.96,
+     "stop_prem": 61.957499999999996,
+     "target_prem": 113.1757,
+     "exit_prem": 75.91,
      "exit_time": "11:15",
      "reason": "time",
-     "points": -8.95,
-     "est_rupees": -2337.49
+     "points": -8.85,
+     "est_rupees": -2321.56
     }
    ],
    "notes": [],
-   "net_rupees": 7566.06,
-   "net_points": 165.45
+   "net_rupees": 7581.99,
+   "net_points": 165.55
   },
   {
    "date": "2026-12-29",
@@ -952,6 +952,14 @@
    "notes": [],
    "net_rupees": -7064.85,
    "net_points": -19.7
+  },
+  {
+   "date": "2026-12-30",
+   "method": "replay-v3",
+   "trades": [],
+   "notes": [],
+   "net_rupees": 0,
+   "net_points": 0
   }
  ],
  "last_check": {
@@ -1001,5 +1009,5 @@
   "max_trades": 2,
   "max_consec_losses": 2
  },
- "updated": "2026-12-30T01:48:24.677741+05:30"
+ "updated": "2026-12-30T18:43:27.010148+05:30"
 }
