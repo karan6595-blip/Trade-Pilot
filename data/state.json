@@ -960,6 +960,33 @@
    "notes": [],
    "net_rupees": 0,
    "net_points": 0
+  },
+  {
+   "date": "2026-12-31",
+   "method": "replay-v3",
+   "trades": [
+    {
+     "inst": "BANK NIFTY",
+     "dir": -1,
+     "side": "PE",
+     "strike": 62300,
+     "spot_in": 62294.15,
+     "expiry": "2027-01-26 15:30:00+05:30",
+     "lots": 1,
+     "entry_prem": 869.44,
+     "entry_time": "10:35",
+     "stop_prem": 652.08,
+     "target_prem": 1191.1328,
+     "exit_prem": 796.92,
+     "exit_time": "11:15",
+     "reason": "time",
+     "points": -127.0,
+     "est_rupees": -2315.44
+    }
+   ],
+   "notes": [],
+   "net_rupees": -2315.44,
+   "net_points": -127.0
   }
  ],
  "last_check": {
@@ -1009,5 +1036,5 @@
   "max_trades": 2,
   "max_consec_losses": 2
  },
- "updated": "2026-12-31T01:20:04.990525+05:30"
+ "updated": "2026-12-31T19:01:34.662158+05:30"
 }
