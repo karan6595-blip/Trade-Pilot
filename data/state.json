@@ -908,23 +908,23 @@
      "dir": 1,
      "side": "CE",
      "strike": 25350,
-     "spot_in": 25357.75,
+     "spot_in": 25357.55,
      "expiry": "2026-12-29 15:30:00+05:30",
      "lots": 5,
-     "entry_prem": 82.71,
+     "entry_prem": 82.61,
      "entry_time": "10:53",
-     "stop_prem": 62.0325,
-     "target_prem": 113.3127,
-     "exit_prem": 75.96,
+     "stop_prem": 61.957499999999996,
+     "target_prem": 113.1757,
+     "exit_prem": 75.91,
      "exit_time": "11:15",
      "reason": "time",
-     "points": -8.95,
-     "est_rupees": -2337.49
+     "points": -8.85,
+     "est_rupees": -2321.56
     }
    ],
    "notes": [],
-   "net_rupees": 7566.06,
-   "net_points": 165.45
+   "net_rupees": 7581.99,
+   "net_points": 165.55
   },
   {
    "date": "2026-12-29",
@@ -987,6 +987,33 @@
    "notes": [],
    "net_rupees": -2315.44,
    "net_points": -127.0
+  },
+  {
+   "date": "2027-01-01",
+   "method": "replay-v3",
+   "trades": [
+    {
+     "inst": "NIFTY 50",
+     "dir": 1,
+     "side": "CE",
+     "strike": 25250,
+     "spot_in": 25240.5,
+     "expiry": "2027-01-05 15:30:00+05:30",
+     "lots": 3,
+     "entry_prem": 147.25,
+     "entry_time": "09:52",
+     "stop_prem": 110.4375,
+     "target_prem": 201.73250000000002,
+     "exit_prem": 171.64,
+     "exit_time": "11:15",
+     "reason": "time",
+     "points": 52.8,
+     "est_rupees": 4592.22
+    }
+   ],
+   "notes": [],
+   "net_rupees": 4592.22,
+   "net_points": 52.8
   }
  ],
  "last_check": {
@@ -1036,5 +1063,5 @@
   "max_trades": 2,
   "max_consec_losses": 2
  },
- "updated": "2027-01-01T01:35:08.789104+05:30"
+ "updated": "2027-01-01T19:29:30.808632+05:30"
 }
